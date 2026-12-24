@@ -84,7 +84,7 @@ jobs:
           restore-keys: |
             go-build-lint-${{ runner.os }}-${{ hashFiles('go.sum') }}-
             go-build-lint-${{ runner.os }}-
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10.0.0
 
   tidy:
     runs-on: ubuntu-latest
